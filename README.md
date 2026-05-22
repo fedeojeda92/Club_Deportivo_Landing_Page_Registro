@@ -3,7 +3,7 @@
 This repository contains a mobile-first, performance-optimized landing page designed for a youth sports operator. To align with modern data-driven UI/UX practices, the project implements a native client-side A/B testing mechanism to measure and optimize user conversion rates.
 
 ## 🚀 Live Demo
-[Insert your Netlify / Vercel link here]
+https://landingregisterclub.netlify.app/
 
 ## 🛠️ Tech Stack
 - **Front-End:** HTML5, CSS3 (Mobile-First Layouts), JavaScript (Vanilla ES6+).
