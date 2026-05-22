@@ -1,0 +1,177 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?q=80&w=1200') no-repeat center center/cover;
+    height: 65vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero-container h1 { 
+    font-size: 2.5rem; 
+    margin-bottom: 20px; 
+    max-width: 800px;
+}
+
+.hero-container p { 
+    font-size: 1.2rem; 
+    margin-bottom: 30px; 
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn {
+    padding: 15px 35px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Variant A: Control Group Style */
+.btn-control {
+    background-color: #0056b3;
+    color: white;
+}
+.btn-control:hover { 
+    background-color: #004085; 
+}
+
+/* Variant B: High-Conversion Style */
+.btn-variant-b {
+    background-color: #28a745;
+    color: white;
+    box-shadow: 0 4px 15px rgba(40, 167, 69, 0.4);
+}
+.btn-variant-b:hover { 
+    background-color: #218838; 
+    transform: scale(1.05); 
+}
+
+/* Benefits Section */
+.benefits { 
+    padding: 60px 20px; 
+    text-align: center; 
+}
+.benefits h2 {
+    margin-bottom: 30px;
+}
+.grid { 
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 25px; 
+}
+.card { 
+    background: white; 
+    padding: 25px; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05); 
+    width: 320px; 
+    text-align: left;
+}
+.card h3 {
+    margin-bottom: 10px;
+    color: #111;
+}
+
+/* ==========================================================================
+   REGISTRATION MODAL & FORM STYLES (UI/UX)
+   ========================================================================== */
+.modal {
+    display: none; 
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(4px); 
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 450px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.close-btn {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #aaa;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+.close-btn:hover { color: #333; }
+
+.modal-content h2 { margin-bottom: 10px; font-size: 1.8rem; color: #111; }
+.modal-content p { margin-bottom: 25px; color: #666; font-size: 0.95rem; }
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #444;
+}
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+}
+.form-group input:focus {
+    border-color: #0056b3;
+    outline: none;
+}
+
+.btn-submit {
+    background-color: #ffc107;
+    color: #111;
+    width: 100%;
+    margin-top: 10px;
+}
+.btn-submit:hover {
+    background-color: #e0a800;
+    transform: translateY(-2px);
+}
